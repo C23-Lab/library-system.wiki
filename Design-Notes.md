@@ -20,4 +20,4 @@ A university library system. Members can borrow and return books, reserve books 
 Unit tests cover an empty library, zero/None values, 1,000,000 values and numbers larger than 64 bits.
 
 ## Development log
-- 1 Dec 2026: created repository, README and issues.
+- - 1 Dec 2026: uploaded source code and tests; closed issues #1 to #5.
